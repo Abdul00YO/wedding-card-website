@@ -7,7 +7,7 @@ export const baratEvent = {
   time: "07:00 PM",
   schedule: [
     { label: "Guest Arrival", time: "07:00 PM" },
-    { label: "Dinner & Barat Reception", time: "08:00 PM" },
+    { label: "Dinner", time: "08:00 PM" },
     { label: "Rukhsati", time: "09:00 PM" }
   ],
   venueName: "Hotel Javson",
